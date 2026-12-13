@@ -188,9 +188,4 @@ Built to target **60 fps on Android 11+ devices with 2 GB RAM**:
 - [ ] Tire smoke and drift spark particle effects
 - [ ] On-device profiling and play-testing with real players
 
----
 
-## Authors
-
-- **Asma Trabelsi**
-- **Oumaima Fdhila**
