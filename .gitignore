@@ -1,0 +1,62 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store & JetBrains Rider plugin cache
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Visual Studio, Rider, and VS Code
+.vs/
+.idea/
+.vscode/
+.vsconfig
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files for debug symbols
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D generated file on crash reports
+sysinfo.txt
+
+# Builds & packages (Android, iOS, Desktop)
+*.apk
+*.aab
+*.ipa
+*.app
+*.unitypackage
+
+# Crashlytics / Gradle / Android local artifacts
+crashlytics-build.properties
+gradle.properties
+local.properties
+
+# Logs & OS files
+*.log
+*.stacktrace
+.DS_Store
+Thumbs.db
+Desktop.ini
