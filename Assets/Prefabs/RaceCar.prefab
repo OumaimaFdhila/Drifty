@@ -1,0 +1,222 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1904485500229528453
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8468841577826365882}
+  m_Layer: 0
+  m_Name: CarVisual
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8468841577826365882
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1904485500229528453}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1114010145846662926}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7085109491022070757
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1114010145846662926}
+  - component: {fileID: 3717902825381562582}
+  - component: {fileID: 4723196112378831246}
+  - component: {fileID: 329322160951478334}
+  - component: {fileID: 1499423749205398066}
+  - component: {fileID: 2941023703823174885}
+  m_Layer: 0
+  m_Name: RaceCar
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1114010145846662926
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7085109491022070757}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8468841577826365882}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!54 &3717902825381562582
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7085109491022070757}
+  serializedVersion: 5
+  m_Mass: 1200
+  m_LinearDamping: 0.15
+  m_AngularDamping: 2
+  m_CenterOfMass: {x: 0, y: -0.2, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 0
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 1
+  m_Constraints: 80
+  m_CollisionDetection: 2
+--- !u!65 &4723196112378831246
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7085109491022070757}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.9, y: 1.2, z: 4.2}
+  m_Center: {x: 0, y: 0.6, z: 0}
+--- !u!114 &329322160951478334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7085109491022070757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e41c9fd3da584f7e895ce39d044bc41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Drifty.Racer
+  displayName: Racer
+  isPlayer: 0
+--- !u!114 &1499423749205398066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7085109491022070757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f6478990123456789abc0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Drifty.CarController
+  visualModelRoot: {fileID: 8468841577826365882}
+  cruiseSpeed: 24
+  maxSpeed: 32
+  driveForce: 30
+  downforce: 18
+  normalTurnRate: 95
+  driftTurnRate: 135
+  zeroDriftSpinRate: 250
+  yawResponse: 8
+  normalLateralGrip: 9.5
+  driftLateralGrip: 2.4
+  zeroDriftLateralGrip: 0.25
+  driftSteerThreshold: 0.55
+  minDriftSpeed: 10
+  extremeTurnThreshold: 0.92
+  extremeTurnOverloadRate: 0.85
+  flickPreloadThreshold: 0.45
+  flickSnapThreshold: 0.78
+  flickTimeWindow: 0.45
+  flickInstabilityImpulse: 1.05
+  instabilityRecoveryRate: 0.9
+  counterSteerRecoveryBonus: 1.4
+  zeroDriftExitThreshold: 0.35
+  driftTierSeconds: {x: 0.8, y: 1.8, z: 3}
+  driftTierBoost: {x: 0.8, y: 1.4, z: 2.2}
+  driftBoostSpeed: 8
+  draftRange: 16
+  draftWidth: 3
+  draftBonusSpeed: 2.5
+  maxBodyRollAngle: 8
+  bodyRollSmoothing: 10
+  minAirTimeForLandingVibration: 0.18
+  curbVibrationCooldown: 0.14
+  curbShakeAmplitude: 0.14
+  landingShakeAmplitude: 0.38
+  soundPreset: 0
+  customSoundProfile:
+    baseFrequencyHz: 96
+    harmonicRichness: 0.7
+    rumbleDepth: 0.24
+    rumbleRateHz: 20
+    exhaustGrit: 0.12
+    minEnginePitch: 0.78
+    maxEnginePitch: 1.85
+    boostPitchBonus: 0.48
+    boostVolumeBonus: 0.25
+    driftSquealHz: 1040
+    driftNoiseMix: 0.62
+    minDriftPitch: 0.92
+    maxDriftPitch: 1.28
+  frontWheelLocalOffset: {x: 0.76, y: 0, z: 1.45}
+  frontWheelMaxHeightAboveRoad: 0.85
+  doomedDropThreshold: 2
+  doomedTumbleDuration: 0.85
+  maxDropBelowRoad: 14
+  doomedTumbleAngularSpeed: {x: 230, y: 150, z: 410}
+  respawnStepBack: 12
+  respawnLaunchRamp: 0.7
+  respawnGhostSeconds: 1.6
+  stuckSeconds: 2.5
+  wrongWayRespawnSeconds: 4
+--- !u!114 &2941023703823174885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7085109491022070757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f6478990123456789abc13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Drifty.DriftSkidMarks
+  skidMarkMaterial: {fileID: 2100000, guid: a1b2c3d4e5f6478990123456789abc12, type: 2}
+  markWidth: 0.34
+  markLifetime: 3.2
+  minVertexDistance: 0.25
+  rearWheelOffset: {x: 0.76, y: 0.04, z: -1.25}

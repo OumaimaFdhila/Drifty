@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sky
+  m_Shader: {fileID: 4800000, guid: a1b2c3d4e5f6478990123456789abc01, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _CloudCoverage: 0.56
+    - _CloudDomeCurve: 0.22
+    - _CloudOpacity: 0.96
+    - _CloudScale: 2.6
+    - _CloudSoftness: 0.03
+    - _CloudSpeed: 0.025
+    - _GroundExponent: 2.5
+    - _HorizonExponent: 1.6
+    - _SkyMidPoint: 0.35
+    - _SunHaloIntensity: 0.35
+    - _SunHaloPower: 12
+    - _SunSize: 0.045
+    - _SunSoftness: 0.015
+    m_Colors:
+    - _CloudColor: {r: 1, g: 1, b: 1, a: 1}
+    - _CloudShadowColor: {r: 0.72, g: 0.86, b: 0.98, a: 1}
+    - _GroundColor: {r: 0.11764706, g: 0.49803922, b: 0.6392157, a: 1}
+    - _HorizonColor: {r: 0.8745098, g: 0.98039216, b: 1, a: 1}
+    - _MidColor: {r: 0.30980393, g: 0.827451, b: 0.9607843, a: 1}
+    - _SunColor: {r: 1, g: 0.96, b: 0.82, a: 1}
+    - _TopColor: {r: 0.05882353, g: 0.56078434, b: 0.8784314, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

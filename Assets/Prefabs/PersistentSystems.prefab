@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &455131594086002463
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7334866917409683331}
+  - component: {fileID: 9167337917513679084}
+  - component: {fileID: 6760331541456042606}
+  - component: {fileID: 2644068538582495753}
+  m_Layer: 0
+  m_Name: PersistentSystems
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7334866917409683331
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 455131594086002463}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9167337917513679084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 455131594086002463}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f6478990123456789abc06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  qualityTier: 0
+  lowRamThresholdMb: 2560
+  mediumRamThresholdMb: 4608
+  lowRenderScale: 0.75
+  lowShadowDistance: 25
+  lowTargetFps: 60
+  mediumRenderScale: 0.85
+  mediumShadowDistance: 40
+  mediumTargetFps: 60
+  highRenderScale: 1
+  highShadowDistance: 60
+  highMsaaSamples: 2
+  highTargetFps: 60
+--- !u!114 &6760331541456042606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 455131594086002463}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f6478990123456789abc08, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  musicClip: {fileID: 8300000, guid: a1b2c3d4e5f6478990123456789abc14, type: 3}
+  engineLoopClip: {fileID: 0}
+  driftScreechClip: {fileID: 0}
+  uiClickClip: {fileID: 0}
+  driftComboClip: {fileID: 0}
+  crashClip: {fileID: 0}
+  useProceduralVehicleAudio: 1
+  defaultCarPreset: 0
+  musicVolume: 0.45
+  sfxVolume: 0.85
+  engineMaxVolume: 0.42
+  driftMaxVolume: 0.52
+  loopFadeSpeed: 9
+  sfxPoolSize: 6
+--- !u!114 &2644068538582495753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 455131594086002463}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f6478990123456789abc1a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  transitionColor: {r: 0.08, g: 0.14, b: 0.28, a: 1}
+  fadeOutDuration: 0.25
+  fadeInDuration: 0.3
